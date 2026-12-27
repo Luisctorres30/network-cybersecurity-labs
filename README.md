@@ -64,6 +64,15 @@ Topics and hands-on skills covered in my Mohawk College coursework so far, organ
 
 *Skills for SOC / IT support: reading network diagrams, understanding how enterprise networks are built, and communicating a design clearly to technical and non-technical audiences.*
 
+## Lab summaries
+
+Clean write-ups of completed labs (objective, tools, what was configured, result, and the skills each one shows):
+
+- 📡 [Wireless Networking](wireless/) — BSS configuration, beacon/DCF frame analysis, spectrum analysis, rogue devices, enterprise WLANs (Cisco simulator, wireless bridge, Ubiquiti UniFi)
+- 🐧 [Linux Administration](linux/) — users/groups, storage, Apache services, NFS, backup/recovery, logging, routing
+- 🖥️ [Virtualization](virtualization/) — Windows VM cloning, VM networking, Hyper-V with Windows Server 2022
+- 🌐 [Network Design](network-design/) — team enterprise network design proposal for a 380-employee company
+
 ## How this repo is organized
 Each lab gets its own folder with a README explaining the goal, setup, steps, and what I learned.
 
